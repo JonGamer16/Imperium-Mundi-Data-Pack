@@ -1,0 +1,49 @@
+{
+    "type": "crafting_shaped",
+    "category": "equipment",
+    "pattern": [
+        "  d",
+        "dd ",
+        "sd "
+    ],
+    "key": {
+        "s": "stick",
+        "d": "diamond"
+    },
+    "result": {
+        "id": "diamond_sword",
+        "count": 1,
+        "components": {
+            "item_name": "Diamond Rapier",
+            "attribute_modifiers": [
+                {
+                    "type": "attack_damage",
+                    "amount": 3,
+                    "operation": "add_value",
+                    "slot": "mainhand",
+                    "id": "base_attack_damage"
+                },
+                {
+                    "type": "attack_speed",
+                    "amount": -1,
+                    "operation": "add_value",
+                    "slot": "mainhand",
+                    "id": "base_attack_speed"
+                },
+                {
+                    "type": "attack_knockback",
+                    "amount": -0.5,
+                    "operation": "add_multiplied_base",
+                    "slot": "mainhand",
+                    "id": "attack_knockback"
+                }
+            ],
+            "minimum_attack_charge": 1,
+            "enchantable": {
+                "value": 10
+            },
+            "item_model": "imperium:diamond_rapier",
+            "damage_type": "imperium:light"
+        }
+    }
+}

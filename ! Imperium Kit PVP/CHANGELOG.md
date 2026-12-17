@@ -3,6 +3,46 @@
 Newest first. Dates are when the change was made in the test world. The matching commit, once
 there is one, carries the same date in its title.
 
+## 2026-11-29 — Thrown Diamond Javelin model (SMP) *(untested)*
+
+- A thrown trident is drawn with a hardcoded model, so a thrown Diamond Javelin now gets an
+  `item_display` of the thrown item, drawn with its in-hand model (`item_display: "none"`).
+  Files: SMP `function/javelin/*`, plus the SMP pack's first `load`/`tick` (`smp/load`, `smp/tick`).
+- **`Invisible:1b` does NOT hide a thrown trident** (tested 2026-11-29). The vanilla trident still shows.
+- **Riding doesn't work for this.** A passenger sits on top of the trident's hitbox, so the display
+  floated above a landed trident (tested). The display now follows by teleport instead: each tick it
+  faces from last tick's spot to the trident's new one, then moves onto it. The two are linked by a
+  shared `im_tridentId` score, so the loop does no NBT reads.
+- So the RP (`resources/`, re-zipped) hides `entity/trident/trident.png` (path since 26.1), and
+  **every** thrown trident gets a display of its own item: players, Drowned, `/summon`.
+  A plain transparent texture drew the trident **black** (tested): thrown tridents render solid,
+  which ignores alpha. So the texture is a marker (magenta at alpha 0), and an RP override of
+  `shaders/core/entity.fsh` discards exactly those texels. Re-apply it after each game update (see
+  `resources/README.md`); Iris users will still see a black trident.
+  Held vanilla tridents shared that texture, so `minecraft:items/trident.json` now draws them with a
+  flat sprite (`imperium:item/trident_in_hand`, the javelin's hand transforms). Its texture is a
+  new 32×32 `imperium:item/trident_in_hand` (2026-11-30; inventory icon stays vanilla).
+- The display is scaled 1.7× (an item_display draws smaller than the in-hand view; 1.7× settled by eye 2026-12-01), with
+  `translation` z -0.675 (from -0.45 at 1×), so the tip still lands just ahead of the trident.
+- Diamond Battleaxe: its axe head faced the wrong way in first person only. A negative X scale in
+  the display transform turned the model inside out (back-face culling; tested), so instead
+  `items/diamond_battleaxe.json` picks `diamond_battleaxe_in_hand_fp` in first person: same
+  `spear_in_hand` parent, texture reflected across its diagonal (shaft stays, head swaps sides).
+  Re-export `diamond_battleaxe_in_hand_fp.png` if the in-hand sprite changes.
+- Diamond Cutlass: its art fills only ~23×18 of the 32×32 canvas, so it looked small in slots. Its model
+  now has a `gui` display transform: 1.35× scale, shifted (-1, +1.35) to re-centre the off-centre art.
+  Same for Diamond Rapier (20×20, centred: 1.55×) and Diamond Scythe (20×24: 1.3×, shifted (-1.3, +0.65)).
+  Diamond War Pick (24×24, centred): 1.3× (2026-12-07).
+  Rule: scale = 31 / longest art side; shift = -(art centre offset in px) × 0.5 × scale.
+- New tridents are found with one `@e[type=trident,tag=!im.trident_checked]` per tick (`smp/tick`;
+  Drowned throws don't touch a stat). The follow loop runs from tick while any trident display is loaded
+  (gating it on tridents left the last one's display behind after pickup: tested), so tridents in
+  reloaded chunks get picked up again.
+- Cost is planned for players throwing tridents everywhere for fun. A trident that hasn't moved for a
+  tick rests (`im.trident_rest`): it costs one 0.01-radius entity check per tick, and it wakes the same
+  tick its display is no longer on it (piston, slime block, falling, Loyalty). A moving trident looks
+  for its display within 8 blocks first, so the lookup doesn't grow with the total number of displays.
+
 ## 2026-11-11 — SMP shields + Deflection enchantment *(Deflection tested on mobs; rest untested)*
 
 - `imperium:deflection` (Core, shields): when you block a melee hit holding a Deflection shield,

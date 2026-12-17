@@ -1,0 +1,57 @@
+{
+    "description": {
+        "text": "Custom Knockback",
+        "color": "gray"
+    },
+    "supported_items": "#enchantable/weapon",
+    "slots": [
+        "mainhand"
+    ],
+    "weight": 1,
+    "anvil_cost": 1,
+    "min_cost": {
+        "base": 1,
+        "per_level_above_first": 1
+    },
+    "max_cost": {
+        "base": 1,
+        "per_level_above_first": 1
+    },
+    "max_level": 1,
+    "effects": {
+        "minecraft:post_attack": [
+            {
+                "enchanted": "attacker",
+                "affected": "victim",
+                "effect": {
+                    "type": "minecraft:run_function",
+                    "function": "imperium:enchantments/kb_control"
+                },
+                "requirements": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "direct_attacker",
+                    "predicate": {
+                        "entity_type": "minecraft:player"
+                    }
+                }
+            }
+        ],
+        "minecraft:tick": [
+            {
+                "requirements": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "flags": {
+                            "is_sprinting": true
+                        }
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:run_function",
+                    "function": "imperium:enchantments/kb_control_sprint"
+                }
+            }
+        ]
+    }
+}
