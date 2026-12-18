@@ -10,7 +10,7 @@
 function imperium:motion/internal/bits
 
 item replace entity @s saddle with minecraft:saddle[\
-    equippable={slot:"saddle",equip_sound:"intentionally_empty"},\
+    equippable={slot:"saddle"},\
     enchantments={"imperium:motion_impulse":1}\
 ]
 

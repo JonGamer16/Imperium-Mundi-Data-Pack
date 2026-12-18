@@ -12,6 +12,7 @@
               "components": {
                 "minecraft:item_model": "minecraft:chainmail_chestplate",
                 "minecraft:equippable": {
+                  "equip_sound": "minecraft:item.armor.equip_generic",
                   "asset_id": "minecraft:chainmail",
                   "slot": "chest"
                 },

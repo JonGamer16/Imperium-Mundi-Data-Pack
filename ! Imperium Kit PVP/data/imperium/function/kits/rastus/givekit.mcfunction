@@ -15,7 +15,7 @@ execute unless items entity @s armor.head * run \
             ],\
             !max_damage,\
             item_model="minecraft:leather_helmet",\
-            equippable={slot:head,asset_id:"minecraft:leather"},\
+            equippable={slot:head,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=3949738,\
             trim={material:"lapis",pattern:"dune"},\
             custom_name={text:"Dueling Helmet",color:blue,italic:false},\
@@ -27,7 +27,7 @@ execute unless items entity @s armor.chest * run \
             !attribute_modifiers,\
             !max_damage,\
             item_model="minecraft:chainmail_chestplate",\
-            equippable={slot:chest,asset_id:"minecraft:chainmail"},\
+            equippable={slot:chest,asset_id:"minecraft:chainmail",equip_sound:"minecraft:item.armor.equip_generic"},\
             trim={material:"lapis",pattern:"raiser"},\
             custom_name={text:"Dueling Chestplate",color:blue,italic:false},\
             custom_data={"imperium_kit":1b},\
@@ -38,7 +38,7 @@ execute unless items entity @s armor.legs * run \
             !attribute_modifiers,\
             !max_damage,\
             item_model="minecraft:chainmail_leggings",\
-            equippable={slot:legs,asset_id:"minecraft:chainmail"},\
+            equippable={slot:legs,asset_id:"minecraft:chainmail",equip_sound:"minecraft:item.armor.equip_generic"},\
             trim={material:"lapis",pattern:"sentry"},\
             custom_name={text:"Dueling Leggings",color:blue,italic:false},\
             custom_data={"imperium_kit":1b},\
@@ -49,7 +49,7 @@ execute unless items entity @s armor.feet * run \
             !attribute_modifiers,\
             !max_damage,\
             item_model="minecraft:leather_boots",\
-            equippable={slot:feet,asset_id:"minecraft:leather"},\
+            equippable={slot:feet,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=3949738,\
             trim={material:"iron",pattern:"raiser"},\
             custom_name={text:"Dueling Boots",color:blue,italic:false},\

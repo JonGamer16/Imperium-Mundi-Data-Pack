@@ -15,7 +15,7 @@ execute unless items entity @s armor.head * run \
                 {type:"knockback_resistance",amount:0.44,operation:"add_value",slot:"head",id:"head"},\
             ],\
             item_model="minecraft:iron_helmet",\
-            equippable={slot:head,asset_id:"minecraft:iron"},\
+            equippable={slot:head,asset_id:"minecraft:iron",equip_sound:"minecraft:item.armor.equip_generic"},\
             custom_name={color:"yellow",italic:false,text:"Shieldsman Helmet"},\
             trim={material:"copper",pattern:"sentry"},\
             custom_data={"imperium_kit":1b}\
@@ -26,7 +26,7 @@ execute unless items entity @s armor.chest * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:iron_chestplate",\
-            equippable={slot:chest,asset_id:"minecraft:iron"},\
+            equippable={slot:chest,asset_id:"minecraft:iron",equip_sound:"minecraft:item.armor.equip_generic"},\
             custom_name={color:"yellow",italic:false,text:"Shieldsman Chestplate"},\
             trim={material:"copper",pattern:"coast"},\
             custom_data={"imperium_kit":1b}\
@@ -37,7 +37,7 @@ execute unless items entity @s armor.legs * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:chainmail_leggings",\
-            equippable={slot:legs,asset_id:"minecraft:chainmail"},\
+            equippable={slot:legs,asset_id:"minecraft:chainmail",equip_sound:"minecraft:item.armor.equip_generic"},\
             custom_name={color:"yellow",italic:false,text:"Shieldsman Leggings"},\
             trim={material:"iron",pattern:"snout"},\
             custom_data={"imperium_kit":1b}\
@@ -48,7 +48,7 @@ execute unless items entity @s armor.feet * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:iron_boots",\
-            equippable={slot:feet,asset_id:"minecraft:iron"},\
+            equippable={slot:feet,asset_id:"minecraft:iron",equip_sound:"minecraft:item.armor.equip_generic"},\
             custom_name={color:"yellow",italic:false,text:"Shieldsman Boots"},\
             trim={material:"iron",pattern:"snout"},\
             custom_data={"imperium_kit":1b}\

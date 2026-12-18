@@ -17,7 +17,7 @@ execute unless items entity @s armor.head * run \
                 {type:"knockback_resistance",amount:0.44,operation:"add_value",slot:"head",id:"head"},\
             ],\
             item_model="minecraft:chainmail_helmet",\
-            equippable={slot:head,asset_id:"minecraft:chainmail"},\
+            equippable={slot:head,asset_id:"minecraft:chainmail",equip_sound:"minecraft:item.armor.equip_generic"},\
             trim={material:"netherite",pattern:"eye"},\
             custom_name={text:"Bounty Hunter Helmet",color:gold,italic:false},\
             custom_data={"imperium_kit":1b},\
@@ -28,7 +28,7 @@ execute unless items entity @s armor.chest * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:chainmail_chestplate",\
-            equippable={slot:chest,asset_id:"minecraft:chainmail"},\
+            equippable={slot:chest,asset_id:"minecraft:chainmail",equip_sound:"minecraft:item.armor.equip_generic"},\
             trim={material:"iron",pattern:"silence"},\
             custom_name={text:"Bounty Hunter Chestplate",color:gold,italic:false},\
             custom_data={"imperium_kit":1b},\
@@ -39,7 +39,7 @@ execute unless items entity @s armor.legs * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:leather_leggings",\
-            equippable={slot:legs,asset_id:"minecraft:leather"},\
+            equippable={slot:legs,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=14464401,\
             trim={material:"netherite",pattern:"snout"},\
             custom_name={text:"Bounty Hunter Leggings",color:gold,italic:false},\
@@ -51,7 +51,7 @@ execute unless items entity @s armor.feet * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:leather_boots",\
-            equippable={slot:feet,asset_id:"minecraft:leather"},\
+            equippable={slot:feet,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=14464401,\
             trim={material:"copper",pattern:"bolt"},\
             custom_name={text:"Bounty Hunter Boots",color:gold,italic:false},\

@@ -36,7 +36,7 @@ diamond_dagger: {
     enchantments: { sharpness: 1 },
     lore: ["A gray tooltip line"],
     recipe: { pattern: ["  d", " d ", "s  "], key: { s: "stick", d: "diamond" } },
-    components: { max_damage: 500 },                     // any other component, raw 26.3 JSON
+    components: { max_damage: 500 },                     // any other component, raw 26.4 JSON
 },
 ```
 

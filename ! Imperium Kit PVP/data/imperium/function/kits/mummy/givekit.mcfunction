@@ -26,7 +26,7 @@ execute unless items entity @s armor.chest * run \
             !attribute_modifiers,\
             !max_damage,\
             item_model="minecraft:netherite_chestplate",\
-            equippable={slot:chest,asset_id:"minecraft:netherite"},\
+            equippable={slot:chest,asset_id:"minecraft:netherite",equip_sound:"minecraft:item.armor.equip_generic"},\
             trim={material:"quartz",pattern:"silence"},\
             custom_name={text:"Mummy Chestplate",color:blue,italic:false},\
             custom_data={"imperium_kit":1b}\
@@ -37,7 +37,7 @@ execute unless items entity @s armor.legs * run \
             !attribute_modifiers,\
             !max_damage,\
             item_model="minecraft:netherite_leggings",\
-            equippable={slot:legs,asset_id:"minecraft:netherite"},\
+            equippable={slot:legs,asset_id:"minecraft:netherite",equip_sound:"minecraft:item.armor.equip_generic"},\
             trim={material:"quartz",pattern:"rib"},\
             custom_name={text:"Mummy Leggings",color:blue,italic:false},\
             custom_data={"imperium_kit":1b}\
@@ -48,7 +48,7 @@ execute unless items entity @s armor.feet * run \
             !attribute_modifiers,\
             !max_damage,\
             item_model="minecraft:netherite_boots",\
-            equippable={slot:feet,asset_id:"minecraft:netherite"},\
+            equippable={slot:feet,asset_id:"minecraft:netherite",equip_sound:"minecraft:item.armor.equip_generic"},\
             trim={material:"quartz",pattern:"rib"},\
             custom_name={text:"Mummy Boots",color:blue,italic:false},\
             custom_data={"imperium_kit":1b}\

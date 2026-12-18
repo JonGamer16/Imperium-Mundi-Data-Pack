@@ -1,5 +1,5 @@
 // Tools and everything else. Same fields as weapons (Handheld in ../build_items.ts); anything else
-// goes in `components` as raw 26.3 JSON, e.g. a mining tool:
+// goes in `components` as raw 26.4 JSON, e.g. a mining tool:
 //
 //     bronze_pickaxe: {
 //         name: "Bronze Pickaxe", base: "iron_pickaxe",

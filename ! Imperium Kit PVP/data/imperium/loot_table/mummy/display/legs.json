@@ -12,6 +12,7 @@
               "components": {
                 "minecraft:item_model": "minecraft:netherite_leggings",
                 "minecraft:equippable": {
+                  "equip_sound": "minecraft:item.armor.equip_generic",
                   "asset_id": "minecraft:netherite",
                   "slot": "legs"
                 },

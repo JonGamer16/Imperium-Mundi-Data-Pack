@@ -18,7 +18,7 @@ execute unless items entity @s armor.head * run \
                 {type:"knockback_resistance",amount:0.44,operation:"add_value",slot:"head",id:"head"},\
             ],\
             item_model="minecraft:leather_helmet",\
-            equippable={slot:head,asset_id:"minecraft:leather"},\
+            equippable={slot:head,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             custom_name={color:"gold",italic:false,text:"Meowdy's Cap"},\
             dyed_color=16753920,\
             custom_data={"imperium_kit":1b},\
@@ -29,7 +29,7 @@ execute unless items entity @s armor.chest * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:chainmail_chestplate",\
-            equippable={slot:chest,asset_id:"minecraft:chainmail"},\
+            equippable={slot:chest,asset_id:"minecraft:chainmail",equip_sound:"minecraft:item.armor.equip_generic"},\
             custom_name={color:"gold",italic:false,text:"Meowdy's Chestplate"},\
             custom_data={"imperium_kit":1b},\
         ] 1
@@ -39,7 +39,7 @@ execute unless items entity @s armor.legs * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:leather_leggings",\
-            equippable={slot:legs,asset_id:"minecraft:leather"},\
+            equippable={slot:legs,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=16753920,\
             custom_name={color:"gold",italic:false,text:"Meowdy's Pants"},\
             custom_data={"imperium_kit":1b},\
@@ -50,7 +50,7 @@ execute unless items entity @s armor.feet * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:leather_boots",\
-            equippable={slot:feet,asset_id:"minecraft:leather"},\
+            equippable={slot:feet,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             custom_name={color:"gold",italic:false,text:"Meowdy's Boots"},\
             dyed_color=14011067,\
             custom_data={"imperium_kit":1b},\

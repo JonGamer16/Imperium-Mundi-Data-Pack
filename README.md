@@ -13,7 +13,7 @@
 
 # Imperium Mundi Data Packs
 
-Minecraft Java **26.3** (data pack format 121). Vanilla only, no mods.
+Minecraft Java **26.4** (data pack format 129). Vanilla only, no mods.
 
 **About:** a vanilla replica of Imperium Mundi, the free-for-all Kit PvP minigame created by
 awesomebutter234 and JonGamer16. You pick a kit and fight. The focus is on items and fighting styles

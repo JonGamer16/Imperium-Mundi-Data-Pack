@@ -1,6 +1,6 @@
 # Imperium Mundi — Project Wiki
 
-> Vanilla Kit PvP datapack for **Minecraft Java 26.3** (data pack format 121). It started as the
+> Vanilla Kit PvP datapack for **Minecraft Java 26.4** (data pack format 129). It started as the
 > Imperium Mundi booth for the Smithed Summit / Baobab Battlegrounds, and is now a **standalone
 > game**. The Summit integration is gone. This wiki maps **where every file sits, what calls what,
 > and when**, plus flags legacy code to strip and per-tick hotspots to watch.

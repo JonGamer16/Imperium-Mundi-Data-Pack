@@ -8,7 +8,7 @@
 // Rebuild on every save:          bun --watch scripts/build_items.ts
 //
 // The generated JSON is overwritten on every run; don't hand-edit it. Anything the shorthand fields
-// don't cover goes in an item's `components` (raw 26.3 component JSON, wins over the generated ones).
+// don't cover goes in an item's `components` (raw 26.4 component JSON, wins over the generated ones).
 // Removing an item doesn't delete its files: the run lists them (from generated_files.json) to delete.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";

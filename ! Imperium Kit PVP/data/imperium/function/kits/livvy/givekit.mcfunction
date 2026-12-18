@@ -19,7 +19,7 @@ execute unless items entity @s armor.head * run \
                 {type:"knockback_resistance",amount:0.44,operation:"add_value",slot:"head",id:"head"},\
             ],\
             item_model="minecraft:leather_helmet",\
-            equippable={slot:head,asset_id:"minecraft:leather"},\
+            equippable={slot:head,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=4194304,\
             trim={material:"redstone",pattern:"silence"},\
             custom_name={color:"red",italic:false,text:"Vampire Hood"},\
@@ -31,7 +31,7 @@ execute unless items entity @s armor.chest * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:leather_chestplate",\
-            equippable={slot:chest,asset_id:"minecraft:leather"},\
+            equippable={slot:chest,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=4194304,\
             trim={material:"redstone",pattern:"silence"},\
             custom_name={color:"red",italic:false,text:"Vampire Chestplate"},\
@@ -43,7 +43,7 @@ execute unless items entity @s armor.legs * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:leather_leggings",\
-            equippable={slot:legs,asset_id:"minecraft:leather"},\
+            equippable={slot:legs,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=4194304,\
             trim={material:"redstone",pattern:"silence"},\
             custom_name={color:"red",italic:false,text:"Vampire Leggings"},\
@@ -55,7 +55,7 @@ execute unless items entity @s armor.feet * run \
             !max_damage,\
             !attribute_modifiers,\
             item_model="minecraft:leather_boots",\
-            equippable={slot:feet,asset_id:"minecraft:leather"},\
+            equippable={slot:feet,asset_id:"minecraft:leather",equip_sound:"minecraft:item.armor.equip_generic"},\
             dyed_color=4194304,\
             trim={material:"redstone",pattern:"silence"},\
             custom_name={color:"red",italic:false,text:"Vampire Boots"},\

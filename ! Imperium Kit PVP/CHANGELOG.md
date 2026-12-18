@@ -3,6 +3,19 @@
 Newest first. Dates are when the change was made in the test world. The matching commit, once
 there is one, carries the same date in its title.
 
+## 2026-12-16 — Port to Minecraft 26.4 *(tested in-game 2026-12-18)*
+
+- All four packs now declare data pack format 129 (26.4's release format).
+- **Motion library** (Core and SMP Weapons, `motion/internal/apply`): 26.4 removed the
+  `intentionally_empty` sound, so the function failed to load and nothing could launch a player. The
+  throwaway saddle now has no `equip_sound`, which means silent since 26.4.
+- **Default sounds kept:** `equippable` and `consumable` without a sound used to play the generic equip /
+  eat sound; since 26.4 they play nothing. Kit armor, display armor, the dummy's armor, and the five healing
+  items that relied on it now name the sound.
+- The new `ice_ball` projectile is in both `not_mob` entity lists.
+- Checked by loading all four packs in the real 26.3 and 26.4 server jars: 26.3 clean, 26.4 one error before
+  the port and none after. All 114 loot tables give an item.
+
 ## 2026-11-29 — Thrown Diamond Javelin model (SMP) *(untested)*
 
 - A thrown trident is drawn with a hardcoded model, so a thrown Diamond Javelin now gets an
