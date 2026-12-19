@@ -47,7 +47,10 @@
             "enchantable": {
                 "value": 10
             },
-            "item_model": "imperium:diamond_monk_spade"
+            "item_model": "imperium:diamond_monk_spade",
+            "weapon": {
+                "item_damage_per_attack": 1
+            }
         }
     }
 }

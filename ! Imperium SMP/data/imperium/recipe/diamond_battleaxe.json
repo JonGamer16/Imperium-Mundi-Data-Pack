@@ -44,7 +44,11 @@
             "enchantable": {
                 "value": 10
             },
-            "item_model": "imperium:diamond_battleaxe"
+            "item_model": "imperium:diamond_battleaxe",
+            "weapon": {
+                "item_damage_per_attack": 1,
+                "disable_blocking_for_seconds": 5
+            }
         }
     }
 }

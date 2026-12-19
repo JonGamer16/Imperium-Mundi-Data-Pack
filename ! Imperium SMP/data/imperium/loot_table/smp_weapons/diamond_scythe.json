@@ -33,7 +33,11 @@
                                 "enchantable": {
                                     "value": 10
                                 },
-                                "item_model": "imperium:diamond_scythe"
+                                "item_model": "imperium:diamond_scythe",
+                                "weapon": {
+                                    "item_damage_per_attack": 1,
+                                    "disable_blocking_for_seconds": 5
+                                }
                             }
                         }
                     ]

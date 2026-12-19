@@ -2,9 +2,7 @@
     "type": "crafting_shaped",
     "category": "equipment",
     "pattern": [
-        "  d",
-        " s ",
-        "s  "
+        "ssd"
     ],
     "key": {
         "s": "stick",

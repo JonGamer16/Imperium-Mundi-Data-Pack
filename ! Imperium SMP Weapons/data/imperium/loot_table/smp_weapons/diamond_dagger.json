@@ -49,7 +49,10 @@
                                     "imperium:crits": 2
                                 },
                                 "minimum_attack_charge": 0.85,
-                                "item_model": "imperium:diamond_dagger"
+                                "item_model": "imperium:diamond_dagger",
+                                "weapon": {
+                                    "item_damage_per_attack": 1
+                                }
                             }
                         }
                     ]

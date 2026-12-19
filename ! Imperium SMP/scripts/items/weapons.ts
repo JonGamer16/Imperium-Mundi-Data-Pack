@@ -6,6 +6,10 @@ import type { Components, Handheld } from "../build_items.ts";
 // but bypasses the hurt cooldown (imperium:light is in #minecraft:bypasses_cooldown, Core).
 const BYPASS_COOLDOWN: Components = { damage_type: "imperium:light" };
 const TWO_HANDED = { "imperium:two_handed_curse": 1 };
+// Setting weapon replaces the base item's whole component. Vanilla tools lose 2 durability per hit
+// (swords 1); these lose 1. SHIELD_BREAKER also keeps the vanilla axe's 5 s shield disable.
+const WEAPON: Components = { weapon: { item_damage_per_attack: 1 } };
+const SHIELD_BREAKER: Components = { weapon: { item_damage_per_attack: 1, disable_blocking_for_seconds: 5 } };
 
 export default {
     diamond_dagger: {
@@ -13,12 +17,14 @@ export default {
         damage: 5, speed: 2, reach: -0.3,
         kb: { horizontal: 30, vertical: 0 },
         enchantments: { "imperium:offhand_attack": 1, "imperium:crits": 2 },
+        components: WEAPON,
         recipe: { pattern: ["d", "s"], key: { s: "stick", d: "diamond" } },
     },
     diamond_glaive: {
         name: "Diamond Glaive", base: "diamond_sword", model: "imperium:diamond_glaive",
         damage: 8, speed: 1, reach: 1, sweep: 1,
         kb: { horizontal: 50, vertical: 0 },
+        components: WEAPON,
         recipe: { pattern: ["d ", "dd", "s "], key: { s: "stick", d: "diamond" } },
     },
     diamond_rapier: {
@@ -26,7 +32,7 @@ export default {
         damage: 4, speed: 3, knockback: -0.5,
         minCharge: 1,
         enchantable: 10,
-        components: BYPASS_COOLDOWN,
+        components: { ...BYPASS_COOLDOWN, ...WEAPON },
         recipe: { pattern: ["  d", "dd ", "sd "], key: { s: "stick", d: "diamond" } },
     },
     diamond_greatsword: {
@@ -34,6 +40,7 @@ export default {
         damage: 7, speed: 1.4,
         enchantable: 10,
         enchantments: TWO_HANDED,
+        components: WEAPON,
         recipe: { pattern: [" d ", "ddd", "dsd"], key: { s: "stick", d: "diamond" } },
     },
     diamond_javelin: {
@@ -42,7 +49,7 @@ export default {
         enchantable: 10,
         // Stackable items can't have durability, so removing it is what makes it unbreakable.
         components: { "!max_damage": {}, "!damage": {}, max_stack_size: 4 },
-        recipe: { pattern: ["  d", " s ", "s  "], key: { s: "stick", d: "diamond" } },
+        recipe: { pattern: ["ssd"], key: { s: "stick", d: "diamond" } },
     },
     diamond_cutlass: {
         name: "Diamond Cutlass", base: "diamond_sword", model: "imperium:diamond_cutlass",
@@ -51,6 +58,7 @@ export default {
         // Right-click to block player/mob melee and arrows in a narrow 30° arc (15° each side):
         // halves the damage, knockback still applies.
         components: {
+            ...WEAPON,
             blocks_attacks: {
                 damage_reductions: [
                     { type: "#is_player_attack", base: 0, factor: 0.5, horizontal_blocking_angle: 15 },
@@ -67,13 +75,15 @@ export default {
         damage: 11, speed: 0.8, knockback: 0.5,
         enchantable: 10,
         enchantments: TWO_HANDED,
+        components: SHIELD_BREAKER,
         recipe: { pattern: ["dsd", "dsd", " s "], key: { s: "stick", d: "diamond" } },
     },
-    diamond_war_pick: {
-        name: "Diamond War Pick", base: "diamond_pickaxe", model: "imperium:diamond_war_pick",
+    diamond_maul: {
+        name: "Diamond Maul", base: "diamond_pickaxe", model: "imperium:diamond_maul",
         damage: 8, speed: 1.2,
         enchantable: 10,
         enchantments: TWO_HANDED,
+        components: SHIELD_BREAKER,
         recipe: { pattern: ["dsd", " s ", " s "], key: { s: "stick", d: "diamond" } },
     },
     diamond_scythe: {
@@ -81,6 +91,7 @@ export default {
         damage: 9, speed: 1,
         enchantable: 10,
         enchantments: TWO_HANDED,
+        components: SHIELD_BREAKER,
         recipe: { pattern: ["ddd", "  s", "  s"], key: { s: "stick", d: "diamond" } },
     },
     diamond_monk_spade: {
@@ -88,6 +99,7 @@ export default {
         damage: 9, speed: 1,
         enchantable: 10,
         kb: { horizontal: 100, vertical: 150 },
+        components: WEAPON,
         recipe: { pattern: [" d ", "dsd", " s "], key: { s: "stick", d: "diamond" } },
     },
     diamond_drill: {

@@ -37,7 +37,10 @@
             "enchantable": {
                 "value": 10
             },
-            "item_model": "imperium:diamond_greatsword"
+            "item_model": "imperium:diamond_greatsword",
+            "weapon": {
+                "item_damage_per_attack": 1
+            }
         }
     }
 }

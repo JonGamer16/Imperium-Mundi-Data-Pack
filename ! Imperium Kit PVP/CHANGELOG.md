@@ -3,6 +3,20 @@
 Newest first. Dates are when the change was made in the test world. The matching commit, once
 there is one, carries the same date in its title.
 
+## 2026-12-19 — Diamond War Pick renamed to Diamond Maul; weapon durability; Javelin recipe
+
+- Every SMP weapon except the Javelin now sets `weapon` with `item_damage_per_attack: 1`, so the
+  tool-based ones (Battleaxe, Maul, Scythe, Monk Spade) lose 1 durability per hit instead of vanilla's 2.
+  Battleaxe, Maul and Scythe also get `disable_blocking_for_seconds: 5`, like a vanilla axe.
+- Javelin recipe is now a horizontal `stick stick diamond` row; the old diagonal was the vanilla
+  diamond spear's recipe.
+
+- `diamond_war_pick` is now `diamond_maul` everywhere: SMP item script, recipe, loot table, the SMP
+  Weapons copy, and the item definition, model and texture in both resource packs. Stats and recipe
+  are unchanged. Existing War Picks in worlds keep their old name and (now missing) model.
+- Removed leftovers from the 11/23 renames: `diamond_saber` and `diamond_spade` recipes and loot
+  tables (now the Cutlass and Monk Spade).
+
 ## 2026-12-16 — Port to Minecraft 26.4 *(tested in-game 2026-12-18)*
 
 - All four packs now declare data pack format 129 (26.4's release format).

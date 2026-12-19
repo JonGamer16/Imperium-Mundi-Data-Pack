@@ -10,7 +10,7 @@
                         {
                             "type": "minecraft:set_components",
                             "components": {
-                                "item_name": "Diamond War Pick",
+                                "item_name": "Diamond Maul",
                                 "attribute_modifiers": [
                                     {
                                         "type": "attack_damage",
@@ -33,7 +33,11 @@
                                 "enchantable": {
                                     "value": 10
                                 },
-                                "item_model": "imperium:diamond_war_pick"
+                                "item_model": "imperium:diamond_maul",
+                                "weapon": {
+                                    "item_damage_per_attack": 1,
+                                    "disable_blocking_for_seconds": 5
+                                }
                             }
                         }
                     ]

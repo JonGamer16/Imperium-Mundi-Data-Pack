@@ -31,6 +31,9 @@
                                     "value": 10
                                 },
                                 "item_model": "imperium:diamond_cutlass",
+                                "weapon": {
+                                    "item_damage_per_attack": 1
+                                },
                                 "blocks_attacks": {
                                     "damage_reductions": [
                                         {

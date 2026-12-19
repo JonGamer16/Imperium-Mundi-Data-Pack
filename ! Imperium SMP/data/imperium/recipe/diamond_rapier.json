@@ -43,7 +43,10 @@
                 "value": 10
             },
             "item_model": "imperium:diamond_rapier",
-            "damage_type": "imperium:light"
+            "damage_type": "imperium:light",
+            "weapon": {
+                "item_damage_per_attack": 1
+            }
         }
     }
 }
